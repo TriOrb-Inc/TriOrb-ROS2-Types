@@ -3,6 +3,8 @@
 bool assume_planar_floor false
 ---
 bool success
+# 失敗の種類。triorb_common_interface/ErrorCode の定数（成功時は OK）。
+uint8 code
 # 失敗時の理由。成功時は空文字列。
 string message
 # 成功時の Full BA の集計結果を JSON で返す。

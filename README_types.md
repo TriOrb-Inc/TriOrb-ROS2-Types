@@ -431,6 +431,26 @@ string message
 string map_name
 ```
 
+### triorb_slam_interface/srv/ImportMapFile.srv
+```bash
+#==一時保存したファイルをSLAM地図として取り込む==
+# 取り込むファイルの絶対パス（一時保存した場所）
+string path
+# 保存する地図のファイル名
+string filename
+# 同じ名前の地図があるとき上書きするか
+bool overwrite
+---
+# 取り込めたか
+bool success
+# 失敗の種類。triorb_common_interface/ErrorCode の定数（成功時は OK）。
+uint8 code
+# 失敗時の理由。成功時は空文字列。
+string message
+# 成功時に保存した地図のファイル名。失敗時は空文字列。
+string map_name
+```
+
 ### triorb_slam_interface/srv/GetMapList.srv
 ```bash
 #==地図一覧を返答==
