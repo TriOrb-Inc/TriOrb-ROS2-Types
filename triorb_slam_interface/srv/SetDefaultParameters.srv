@@ -1,0 +1,11 @@
+# Atomically replace omni_vslam.yaml.
+string yaml
+# Optional optimistic-lock value. Empty accepts the current revision.
+string expected_sha256
+---
+bool success
+# Failure kind: a triorb_common_interface/ErrorCode constant (OK when success is true).
+uint8 code
+string message
+string sha256
+bool restart_required

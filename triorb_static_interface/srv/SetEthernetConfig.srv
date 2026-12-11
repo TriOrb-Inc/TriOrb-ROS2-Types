@@ -1,0 +1,15 @@
+#==[Service] Set Ethernet connection profile==
+# GUI API: PUT /network/ethernet/config -> ROS 2 service /network/ethernet/config/set
+# Backend: triorb-system-cored NetworkService.SetEthernetConfig
+# Read the saved profile back with GetEthernetConfig (/network/ethernet/config/get).
+# Ethernet profile to create or update in NetworkManager.
+EthernetConfig config
+---
+# True when the Ethernet profile was created or updated successfully.
+bool success
+# Failure kind: a triorb_common_interface/ErrorCode constant (OK when success is true).
+uint8 code
+# Human-readable completion or error details.
+string message
+# NetworkManager connection ID of the resulting Ethernet profile.
+string connection_id

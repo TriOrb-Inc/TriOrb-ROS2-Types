@@ -1,0 +1,7 @@
+# Get CAMERA_DEVS, CAMERA_ROTATIONS, and robot_max_vel.yaml.
+---
+RobotParameters parameters
+bool success
+# Failure kind: a triorb_common_interface/ErrorCode constant (OK when success is true).
+uint8 code
+string message

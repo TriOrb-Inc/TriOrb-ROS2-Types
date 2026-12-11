@@ -1,0 +1,27 @@
+#**
+#* Copyright 2026 TriOrb Inc.
+#*
+#* Licensed under the Apache License, Version 2.0 (the "License");
+#* you may not use this file except in compliance with the License.
+#* You may obtain a copy of the License at
+#*
+#*     http://www.apache.org/licenses/LICENSE-2.0
+#*
+#* Unless required by applicable law or agreed to in writing, software
+#* distributed under the License is distributed on an "AS IS" BASIS,
+#* WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+#* See the License for the specific language governing permissions and
+#* limitations under the License.
+#**
+
+# Read the current or most recent host update without an action goal ID.
+---
+string phase           # idle, preparing, switching, committed (succeeded), failed, cancelled, rolled_back, or recovery_failed
+string release         # target release of the current or latest update (empty when idle)
+string active_release  # last release committed by the updater (empty if none)
+string error           # update failure reason, if available (including when rollback also fails)
+string rollback_error  # rollback failure reason when phase is recovery_failed
+bool success           # whether the status query succeeded
+uint8 code             # triorb_common_interface/ErrorCode constant (OK when success is true)
+string message         # status query error details when success is false
+bool cancel_requested  # true after a cancel request is accepted during preparation, false after the update ends

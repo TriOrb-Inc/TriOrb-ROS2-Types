@@ -1,0 +1,6 @@
+# DRAFT: get the latest planar robot pose cached by the server.
+---
+TriorbPos3Stamped pose
+bool success
+uint8 code  # triorb_common_interface/ErrorCode constant (OK when success is true)
+string message
