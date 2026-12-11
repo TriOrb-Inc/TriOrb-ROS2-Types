@@ -30,6 +30,7 @@ set(srv_files
   "srv/GetTaskFileList.srv"
   "srv/ListMapFiles.srv"
   "srv/SaveTask.srv"
+  "srv/SetRobotSpec.srv"
   "srv/UploadTaskFile.srv"
 )
 
